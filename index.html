@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculatrice</title>
+</head>
+<body>
+    <div class="contenu">
+   <h1> Nouhou<i>Calculatrice</i></h1>
+     <div class="entete">
+        <textarea name="" class="affich" rows="2" cols="43" readonly></textarea>
+     </div>
+     <div class="option">
+        <div class="premier"> 
+            <button onclick="suppr()" id="cendre">_</button>
+            <button onclick="clean()" id="cendre"> C</button>
+            <button onclick="affiche('%')" id="cendre">% </button>
+            <button onclick="affiche('/')" id="orange"> / </button>
+        </div>
+        <div class="premier"> 
+            <button onclick="affiche(7)"> 7</button>
+            <button onclick="affiche(8)"> 8</button>
+            <button onclick="affiche(9)"> 9</button>
+            <button onclick="affiche('*')" id="orange"> *</button>
+        </div>
+        <div class="premier"> 
+            <button onclick="affiche(4)"> 4</button>
+            <button onclick="affiche(5)">5 </button>
+            <button onclick="affiche(6)"> 6</button>
+            <button onclick="affiche('-')" id="orange"> -</button>
+        </div>
+        <div class="premier"> 
+            <button onclick="affiche(1)"> 1</button>
+            <button onclick="affiche(2)"> 2</button>
+            <button onclick="affiche(3)"> 3</button>
+            <button onclick="affiche('+')" id="orange"> +</button>
+        </div>
+        <div class="premier"> 
+            <button onclick="affiche('.')"> .</button>
+            <button onclick="affiche(0)"> 0</button>
+            <button onclick="affiche(',')"> ,</button>
+            <button onclick="calcule()" id="orange"> = </button>
+        </div>
+        
+     </div>
+    </div>
+    
+</body>
+</html>
