@@ -1,0 +1,46 @@
+
+h1
+{
+    
+    text-align: center
+}
+i
+{
+    color: rgb(236, 142, 34);
+}
+.contenu
+{
+     margin :30px auto;
+    text-align: center;
+    padding: 10px;
+    
+    
+}
+.affich
+{
+    border-radius: 10px 0  10px 0;
+    width: 26%;
+    height: 35px; 
+    border: outset rgb(177, 174, 174) 10;
+    background-color: rgb(41, 40, 40);
+    color: aliceblue;
+    font-size: 24px;
+}
+button
+{
+    border-radius: 9px;
+    width: 6%;
+    height: 40px;
+    margin: 5px;
+    background-color: rgb(26, 25, 25);
+    color: aliceblue;
+   font-size: 24px;
+}
+#orange
+{
+    background-color: rgb(236, 142, 34);
+}
+#cendre
+{
+    background-color: rgb(104, 103, 102);
+}
