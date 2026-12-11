@@ -28,5 +28,12 @@ function calcule()
     
     
 }
-
+function clean()
+{
+    affichage.value="";
+}
+function suppr()
+{
+    affichage.value=affichage.value.slice(0,-1);
+}
 
